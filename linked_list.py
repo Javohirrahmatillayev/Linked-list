@@ -99,7 +99,6 @@ linked_list.append('Tuesday')
 linked_list.append('Wednesday')
 linked_list.prepend('Sunday')
 linked_list.delete('Tuesday')
-linked_list.display()
 
 # print(linked_list.head)
 linked_list.insert_after(linked_list.head.next.next,'Test')
